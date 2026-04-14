@@ -1,0 +1,15 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(python /c/Users/Pierre/AppData/Roaming/Claude/local-agent-mode-sessions/skills-plugin/fa3fd4ad-27ff-4b15-bc85-d72d02c4cb9e/ab837be4-557c-4273-9447-ec3ae73bed72/skills/docx/scripts/office/unpack.py C:/Users/Pierre/Downloads/VitalTrack_Phase1.docx /tmp/vitaltrack_unpacked/)",
+      "Bash(python -c ':*)",
+      "WebFetch(domain:www.solaakinbode.com)",
+      "Bash(npx create-next-app@14 . --typescript --tailwind --eslint --app --import-alias=\"@/*\" --no-git --yes)",
+      "Read(//c/Users/Pierre/Downloads/**)",
+      "Bash(npx create-next-app@14 vitaltrack-app --typescript --tailwind --eslint --app --import-alias=\"@/*\" --no-git --yes)",
+      "Bash(npm install:*)",
+      "Bash(npx tsc:*)",
+      "Bash(npm run:*)"
+    ]
+  }
+}
